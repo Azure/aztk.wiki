@@ -21,7 +21,7 @@ For this tutorial, please copy the folder [`aztk/custom-scripts`](https://github
 
 ## Provision your cluster
 
-### Setting your Docker image and custom script
+### Specify your Spark environment with the __aztk-python__ image and a custom script
 To provision your Spark cluster for Pyspark, you will need to edit `.aztk/cluster.yaml`. You need to set the parameters `docker_repo` and `custom_scripts` as follows:
 ```yaml
 # .aztk/cluster.yaml
