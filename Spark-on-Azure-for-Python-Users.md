@@ -32,7 +32,7 @@ custom_scripts:
     runOn: master
 ...
 ```
-This will tell AZTK to use the __aztk-python__ image to build your cluster as well as configure Jupyter Notebook to run seamlessly after the cluster is set up. _This requires custom-scripts/jupyter.sh to be a valid path from your working directory_
+This will tell AZTK to use the __aztk-python__ image to build your cluster as well as configure Jupyter Notebook to run seamlessly after the cluster is set up. _This requires `custom-scripts/jupyter.sh` to be a valid path from your working directory_
 
 Feel free to modify the other parameters as needed.
 
