@@ -65,7 +65,7 @@ Once you've ssh'ed in, you can also visit `localhost:8080` to see the SparkUI an
 ### Interact with Jupyter Notebook
 Optionally, you can use Jupyter Notebook to interact with your cluster. On your local machine, open up your favorite browser and go to `localhost:8888` to use Jupyter. 
 
-### (Optional) Use mmlspark!
+### (Optional) Start using mmlspark!
 In your Jupyter Notebook, you can start using mmlspark by simply importing the library:
 ```python
 import mmlspark
