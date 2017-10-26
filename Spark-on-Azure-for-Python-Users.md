@@ -1,5 +1,5 @@
-# How to create a PySpark cluster on Azure with AZTK
-This document is a guide for how to create a Apache Spark cluster for the PySpark user. This guide **does not** require any knowledge about Azure or cloud infrastructure.
+# How to use PySpark on Azure with AZTK
+This document is a guide for how to create a Apache Spark cluster for the PySpark user. In this tutorial, we install and setup Anaconda3-5.0.0, a Jupyter Notebook, and mmlspark for you. This guide **does not** require any knowledge about Azure or cloud infrastructure.
 
 The goal for this tutorial is to:
 - Provision a Spark cluster to use PySpark with 
@@ -40,4 +40,21 @@ To install __mmlspark__, you will need to add the following line into at the end
 spark.jars.packages    Azure:mmlspark:0.9 
 ...
 ```
+### Create cluster
+You can now run the __aztk__ cluster create command:
+```sh
+aztk spark cluster create --id <my_spark_cluster> --size 10 
+```
+This command will automatically use the contents that we modified in `.aztk/cluster.yaml` (and `.aztk/spark-defaults.conf`).
 
+## Interact with PySpark
+After you've run your `aztk spark cluster create` command, you will need to wait a few minutes for your cluster to be ready.
+
+Once it is ready, you can use the following command to ssh into your cluster's master node. This command will also port forward the necessary ports to start using Jupyter and the standard Spark UIs:
+```sh
+aztk spark cluster ssh --id <my_spark_cluster>
+```
+
+Once you've ssh'ed in, you'll be in the master node of your cluster. You can simply type `pyspark` to get going.
+
+Optionally, you can use Jupyter Notebook to interact with your cluster. On your local machine, open up your favorite browser and go to `localhost:8888` to use Jupyter. You can also visit `localhost:8080` to see the SparkUI.
