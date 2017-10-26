@@ -63,7 +63,7 @@ Once you've ssh'ed in, you'll be in the master node of your cluster. You can sim
 Once you've ssh'ed in, you can also visit `localhost:8080` to see the SparkUI and monitor the state of your cluster.
 
 ### Interact with Jupyter Notebook
-Optionally, you can use Jupyter Notebook to interact with your cluster. On your local machine, open up your favorite browser and go to `localhost:8888` to use Jupyter. 
+Optionally, you can use Jupyter Notebook to interact with your cluster. On your local machine, open up your favorite browser and go to `localhost:8888` to use Jupyter. When creating a new file, select __PySpark__ to automatically load your SparkSession into the variable `spark`.
 
 ### (Optional) Start using mmlspark!
 In your Jupyter Notebook, you can start using mmlspark by simply importing the library:
