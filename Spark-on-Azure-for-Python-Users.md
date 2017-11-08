@@ -1,5 +1,5 @@
 # How to use PySpark on Azure with AZTK
-This document is a guide for how to create an Apache Spark cluster for the PySpark user. In this tutorial, we install and setup Anaconda3-5.0.0, a Jupyter Notebook, and (optionally) mmlspark for you. 
+This document is a guide for how to create an Apache Spark cluster for the PySpark user. In this tutorial, we install and setup Anaconda3-5.0.0 (python3.6.2), a Jupyter Notebook, and (optionally) mmlspark for you. 
 
 This guide **does not** require any knowledge about Azure or cloud infrastructure.
 
@@ -26,7 +26,7 @@ To provision your Spark cluster for Pyspark, you will need to edit `.aztk/cluste
 ```yaml
 # .aztk/cluster.yaml
 ...
-docker_repo: jiata/aztk-python:0.1.0-spark2.2.0-anaconda3-5.0.0
+docker_repo: jiata/aztk-python:0.1.0-spark2.2.0-python3.6.2
 custom_scripts:
   - script: custom-scripts/jupyter.sh
     runOn: master
