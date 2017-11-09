@@ -1,7 +1,5 @@
 # How to use PySpark on Azure with AZTK
 
-[NOTE: this guide depends on the branch in AZTK - feature/python-container today]
-
 This document is a guide for how to create an Apache Spark cluster for the PySpark user. In this tutorial, we install and setup Anaconda3-5.0.0 (python3.6.2), a Jupyter Notebook, and (optionally) mmlspark for you. 
 
 This guide **does not** require any knowledge about Azure or cloud infrastructure.
@@ -62,11 +60,14 @@ aztk spark cluster ssh --id <my_spark_cluster>
 ```
 
 Once you've ssh'ed in, you'll be in the master node of your cluster. You can simply type `pyspark` to get going.
+![PySpark-Shell](https://github.com/Azure/aztk/blob/master/docs/misc/PySpark%20Shell%20(wiki).png)
 
 Once you've ssh'ed in, you can also visit `localhost:8080` to see the SparkUI and monitor the state of your cluster.
 
 ### Interact with Jupyter Notebook
 Optionally, you can use Jupyter Notebook to interact with your cluster. On your local machine, open up your favorite browser and go to `localhost:8888` to use Jupyter. When creating a new file, select __PySpark__ to automatically load your SparkSession into the variable `spark`.
+
+![jupyter setup](https://github.com/Azure/aztk/blob/master/docs/misc/PySpark%20Jupypter%20(wiki).png)
 
 ### (Optional) Start using mmlspark!
 In your Jupyter Notebook, you can start using mmlspark by simply importing the library:
