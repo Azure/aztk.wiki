@@ -31,7 +31,7 @@ To provision your Spark cluster for Pyspark, you will need to edit `.aztk/cluste
 # .aztk/cluster.yaml
 
 ...
-docker_repo: jiata/aztk-python:0.1.0-spark2.2.0-python3.6.2
+docker_repo: aztk/python:spark2.2.0-python3.6.2-base
 custom_scripts:
   - script: custom-scripts/jupyter.sh
     runOn: master
