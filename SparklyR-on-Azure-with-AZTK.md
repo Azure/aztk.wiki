@@ -31,7 +31,7 @@ To provision your Spark cluster for R users, you will need to edit `.aztk/cluste
 # .aztk/cluster.yaml
 
 ...
-docker_repo: aztk/r-base:spark2.2.0
+docker_repo: aztk/r-base:latest
 custom_scripts:
   - script: custom-scripts/rstudio_server.sh
     runOn: master
