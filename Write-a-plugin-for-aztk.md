@@ -54,8 +54,8 @@ def definition():
     return PluginDefinition(
         ...
         args=[
-            "arg1",
-            "other",
+            "required_arg",
+            ("optional_arg", "default-value"),
         ]
     )
 ```
@@ -63,7 +63,7 @@ def definition():
 #### Step 2: `Optional` Add validation for arguments
 Add a `validate_args` method in `main.py` of the plugin. Each argument this method take are the same as defined above
 ```py
-def validate_args(arg1: "default-value", other: false):
-    if arg1 === "invalid":
-      raise InvalidPluginConfigurationError("Arg 1 is invalid.")
+def validate_args(required_arg, optional_arg):
+    if required_arg === "invalid":
+        raise InvalidPluginConfigurationError("Arg 1 is invalid.")
 ```
