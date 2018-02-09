@@ -16,7 +16,6 @@ In the `main.py` include the following
 ```py
 from aztk.plugins import PluginDefinition, PluginPort, PluginRunTarget
 
-
 def definition():
     return PluginDefinition(
         name="my_plugin_name",
@@ -36,6 +35,35 @@ def definition():
         files=[
             "my-script.sh",
         ],
+        args=[
+            "arg1",
+        ]
     )
 
+```
+
+## Plugin arguments
+Each plugin can have its own arguments
+
+#### Step 1: `Required` List available arguments 
+For that add a list of string corresponding to the argument names in the plugin definition
+```py
+from aztk.error import InvalidPluginConfigurationError
+
+def definition():
+    return PluginDefinition(
+        ...
+        args=[
+            "arg1",
+            "other",
+        ]
+    )
+```
+
+#### Step 2: `Optional` Add validation for arguments
+Add a `validate_args` method in `main.py` of the plugin. Each argument this method take are the same as defined above
+```py
+def validate_args(arg1: "default-value", other: false):
+    if arg1 === "invalid":
+      raise InvalidPluginConfigurationError("Arg 1 is invalid.")
 ```
