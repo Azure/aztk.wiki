@@ -21,13 +21,13 @@ def definition():
         name="my_plugin_name",
         ports=[
             PluginPort(
-              remote=1234,
-              local=1234,
+              internal=1234,
+              public=True
             ),
             PluginPort(
               name="Secondary UI", # You can provide a name if having multiple ports to open to differentiate them
-              remote=1234,
-              local=1234,
+              internal=1234,
+              public=4321,         # If you want to have the public port different you can also provide value here
             )
         ],
         runOn=PluginRunTarget.Master,
